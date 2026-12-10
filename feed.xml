@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+  xmlns:podcast="https://podcastindex.org/namespace/1.0"
+  xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>积木早报</title>
+    <link>https://www.xiaoyuzhoufm.com/podcast/6b18a963dd361f969fea6551</link>
+    <atom:link href="https://Tong1990.github.io/jimu-zaobao/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>每天早上 7 点，用 10 分钟了解最新资讯。《积木早报》是一档财经商业早报播客：科技前沿（AI 与大模型）、时事热点（国内与国际分开讲）、商业洞察与财经盘面，每条事实标注来源，每条新闻给出独立判断。适合通勤路上想快速跟上变化的职场人——听完一期，今天发生了什么、为什么重要，就都清楚了。工作日每日更新，欢迎订阅。本节目由 AI 辅助制作（语音为 AI 合成），内容经人工核查，财经部分不构成投资建议。</description>
+    <itunes:summary>每天早上 7 点，用 10 分钟了解最新资讯。《积木早报》是一档财经商业早报播客：科技前沿（AI 与大模型）、时事热点（国内与国际分开讲）、商业洞察与财经盘面，每条事实标注来源，每条新闻给出独立判断。适合通勤路上想快速跟上变化的职场人——听完一期，今天发生了什么、为什么重要，就都清楚了。工作日每日更新，欢迎订阅。本节目由 AI 辅助制作（语音为 AI 合成），内容经人工核查，财经部分不构成投资建议。</itunes:summary>
+    <language>zh-CN</language>
+    <copyright>© 2026 积木早报</copyright>
+    <itunes:author>积木56</itunes:author>
+    <itunes:owner>
+      <itunes:name>积木56</itunes:name>
+      <itunes:email>tonyyu565656@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://Tong1990.github.io/jimu-zaobao/cover-3000.jpg"/>
+    <image>
+      <url>https://Tong1990.github.io/jimu-zaobao/cover-3000.jpg</url>
+      <title>积木早报</title>
+      <link>https://www.xiaoyuzhoufm.com/podcast/6b18a963dd361f969fea6551</link>
+    </image>
+    <itunes:category text="News">
+      <itunes:category text="Daily News"/>
+    </itunes:category>
+    <itunes:category text="Business"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <podcast:guid>b7e2c9a4-3f5d-4c8a-9e1b-6d2a5f8c4e70</podcast:guid>
+    <item>
+      <title>积木早报 · 12月9日：C919今年预计33架只交付12架，210架订单卡在哪</title>
+      <description>今天三件事：C919今年预计33架只交付12架，210架订单卡在交付；霍尔木兹再升级，卡塔尔LNG船被击中，伊朗称满足七项要求两天内可重开海峡；美联储决议今夜落地，中国11月出口同比增30.2%。
+关键词：财经早报、C919、霍尔木兹、美联储、出口。
+觉得有用欢迎订阅《积木早报》，每天早上 7 点见；也欢迎在评论区留下你的判断。
+本期语音为 AI 合成，内容来源见节目内口播归因，财经不构成投资建议。</description>
+      <itunes:summary>今天三件事：C919今年预计33架只交付12架，210架订单卡在交付；霍尔木兹再升级，卡塔尔LNG船被击中，伊朗称满足七项要求两天内可重开海峡；美联储决议今夜落地，中国11月出口同比增30.2%。
+关键词：财经早报、C919、霍尔木兹、美联储、出口。
+觉得有用欢迎订阅《积木早报》，每天早上 7 点见；也欢迎在评论区留下你的判断。
+本期语音为 AI 合成，内容来源见节目内口播归因，财经不构成投资建议。</itunes:summary>
+      <link>https://www.xiaoyuzhoufm.com/podcast/6b18a963dd361f969fea6551</link>
+      <enclosure url="https://github.com/Tong1990/jimu-zaobao/releases/download/ep-2026-12-09/ep-2026-12-09.mp3" length="10887880" type="audio/mpeg"/>
+      <guid isPermaLink="false">jimu-zaobao-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 07:30:00 +0800</pubDate>
+      <itunes:duration>680</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>积木56</itunes:author>
+    </item>
+    <item>
+      <title>积木早报 · 12月8日：霍尔木兹通航降至每天约10艘，伊朗开出七项条件</title>
+      <description>今天三件事：霍尔木兹通航降至每天约10艘，伊朗开出七项条件；C919一天签210架，交付为什么才是考题；美联储今夜开会，市场押注加息25个基点。
+关键词：财经早报、霍尔木兹、美联储、C919。
+觉得有用欢迎订阅《积木早报》，每天早上 7 点见；也欢迎在评论区留下你的判断。
+本期语音为 AI 合成，内容来源见节目内口播归因，财经不构成投资建议。</description>
+      <itunes:summary>今天三件事：霍尔木兹通航降至每天约10艘，伊朗开出七项条件；C919一天签210架，交付为什么才是考题；美联储今夜开会，市场押注加息25个基点。
+关键词：财经早报、霍尔木兹、美联储、C919。
+觉得有用欢迎订阅《积木早报》，每天早上 7 点见；也欢迎在评论区留下你的判断。
+本期语音为 AI 合成，内容来源见节目内口播归因，财经不构成投资建议。</itunes:summary>
+      <link>https://www.xiaoyuzhoufm.com/podcast/6b18a963dd361f969fea6551</link>
+      <enclosure url="https://github.com/Tong1990/jimu-zaobao/releases/download/ep-2026-12-08/ep-2026-12-08.mp3" length="7532973" type="audio/mpeg"/>
+      <guid isPermaLink="false">jimu-zaobao-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 07:30:00 +0800</pubDate>
+      <itunes:duration>471</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>积木56</itunes:author>
+    </item>
+    <item>
+      <title>积木早报 · 12月10日：美联储加息25个基点，美股为什么基本没跌？</title>
+      <description>今天三件事：①美联储凌晨加息25个基点，点阵图预示明年再加两次，美股盘中一度跌超500点、收盘基本持平；②霍尔木兹11月至少19艘船被袭，美方称护航已超4500艘；③英国测试发现开源Kimi网络攻防追平Claude。
+本期时间轴：00:00 导读 / 00:40 科技 / 03:30 国内 / 05:03 国际 / 06:34 商业 / 08:00 财经 / 10:15 明日关注
+关键词：财经早报、美联储加息、霍尔木兹、Kimi、芯片走私
+觉得有用欢迎订阅《积木早报》，每天早上 7 点见；也欢迎在评论区留下你的判断。
+本期语音为 AI 合成，内容来源见节目内口播归因，财经不构成投资建议。</description>
+      <itunes:summary>今天三件事：①美联储凌晨加息25个基点，点阵图预示明年再加两次，美股盘中一度跌超500点、收盘基本持平；②霍尔木兹11月至少19艘船被袭，美方称护航已超4500艘；③英国测试发现开源Kimi网络攻防追平Claude。
+本期时间轴：00:00 导读 / 00:40 科技 / 03:30 国内 / 05:03 国际 / 06:34 商业 / 08:00 财经 / 10:15 明日关注
+关键词：财经早报、美联储加息、霍尔木兹、Kimi、芯片走私
+觉得有用欢迎订阅《积木早报》，每天早上 7 点见；也欢迎在评论区留下你的判断。
+本期语音为 AI 合成，内容来源见节目内口播归因，财经不构成投资建议。</itunes:summary>
+      <link>https://www.xiaoyuzhoufm.com/podcast/6b18a963dd361f969fea6551</link>
+      <enclosure url="https://github.com/Tong1990/jimu-zaobao/releases/download/ep-2026-12-10/ep-2026-12-10.mp3" length="10410153" type="audio/mpeg"/>
+      <guid isPermaLink="false">jimu-zaobao-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 07:30:00 +0800</pubDate>
+      <itunes:duration>651</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>积木56</itunes:author>
+    </item>
+  </channel>
+</rss>
