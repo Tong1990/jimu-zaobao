@@ -88,5 +88,26 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>积木56</itunes:author>
     </item>
+    <item>
+      <title>积木早报 · 12月11日：美股跌约百分之三、A股放量反弹，同一天为何分化？</title>
+      <description>今天三件事：①中央经济工作会议部署2027年经济工作，内需与就业摆在突出位置；②12月10日美股大跌约3%、A股放量反弹，成交1.68万亿元；③黄仁勋第三次赴国会作证，承认英伟达芯片被转运、海外硬件改只租不卖。
+本期时间轴：00:00 头条 / 00:48 科技 / 03:09 国内 / 04:59 国际 / 06:52 商业 / 08:20 财经
+关键词：财经早报、中央经济工作会议、美股大跌、英伟达、黄仁勋
+觉得有用欢迎订阅《积木早报》，每天早上 7 点见；也欢迎在评论区留下你的判断。
+本期语音为 AI 合成，内容来源见节目内口播归因，财经不构成投资建议。</description>
+      <itunes:summary>今天三件事：①中央经济工作会议部署2027年经济工作，内需与就业摆在突出位置；②12月10日美股大跌约3%、A股放量反弹，成交1.68万亿元；③黄仁勋第三次赴国会作证，承认英伟达芯片被转运、海外硬件改只租不卖。
+本期时间轴：00:00 头条 / 00:48 科技 / 03:09 国内 / 04:59 国际 / 06:52 商业 / 08:20 财经
+关键词：财经早报、中央经济工作会议、美股大跌、英伟达、黄仁勋
+觉得有用欢迎订阅《积木早报》，每天早上 7 点见；也欢迎在评论区留下你的判断。
+本期语音为 AI 合成，内容来源见节目内口播归因，财经不构成投资建议。</itunes:summary>
+      <link>https://www.xiaoyuzhoufm.com/podcast/6b18a963dd361f969fea6551</link>
+      <enclosure url="https://github.com/Tong1990/jimu-zaobao/releases/download/ep-2026-12-11/ep-2026-12-11.mp3" length="11250251" type="audio/mpeg"/>
+      <guid isPermaLink="false">jimu-zaobao-2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 07:30:00 +0800</pubDate>
+      <itunes:duration>703</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>积木56</itunes:author>
+    </item>
   </channel>
 </rss>
