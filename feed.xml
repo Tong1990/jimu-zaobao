@@ -7,8 +7,8 @@
     <title>积木早报</title>
     <link>https://www.xiaoyuzhoufm.com/podcast/6b18a963dd361f969fea6551</link>
     <atom:link href="https://Tong1990.github.io/jimu-zaobao/feed.xml" rel="self" type="application/rss+xml"/>
-    <description>每天早上 7 点，用 10 分钟了解最新资讯。《积木早报》是一档财经商业早报播客：科技前沿（AI 与大模型）、时事热点（国内与国际分开讲）、商业洞察与财经盘面，每条事实标注来源，每条新闻给出独立判断。适合通勤路上想快速跟上变化的职场人——听完一期，今天发生了什么、为什么重要，就都清楚了。工作日每日更新，欢迎订阅。本节目由 AI 辅助制作（语音为 AI 合成），内容经人工核查，财经部分不构成投资建议。</description>
-    <itunes:summary>每天早上 7 点，用 10 分钟了解最新资讯。《积木早报》是一档财经商业早报播客：科技前沿（AI 与大模型）、时事热点（国内与国际分开讲）、商业洞察与财经盘面，每条事实标注来源，每条新闻给出独立判断。适合通勤路上想快速跟上变化的职场人——听完一期，今天发生了什么、为什么重要，就都清楚了。工作日每日更新，欢迎订阅。本节目由 AI 辅助制作（语音为 AI 合成），内容经人工核查，财经部分不构成投资建议。</itunes:summary>
+    <description>每天早上 6 点，用 10 分钟了解最新资讯。《积木早报》是一档财经商业早报播客：科技前沿（AI 与大模型）、时事热点（国内与国际分开讲）、商业洞察与财经盘面，每条事实标注来源，每条新闻给出独立判断。适合通勤路上想快速跟上变化的职场人——听完一期，今天发生了什么、为什么重要，就都清楚了。工作日每日更新，欢迎订阅。本节目由 AI 辅助制作（语音为 AI 合成），内容经人工核查，财经部分不构成投资建议。</description>
+    <itunes:summary>每天早上 6 点，用 10 分钟了解最新资讯。《积木早报》是一档财经商业早报播客：科技前沿（AI 与大模型）、时事热点（国内与国际分开讲）、商业洞察与财经盘面，每条事实标注来源，每条新闻给出独立判断。适合通勤路上想快速跟上变化的职场人——听完一期，今天发生了什么、为什么重要，就都清楚了。工作日每日更新，欢迎订阅。本节目由 AI 辅助制作（语音为 AI 合成），内容经人工核查，财经部分不构成投资建议。</itunes:summary>
     <language>zh-CN</language>
     <copyright>© 2026 积木早报</copyright>
     <itunes:author>积木56</itunes:author>
@@ -29,6 +29,27 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <podcast:guid>b7e2c9a4-3f5d-4c8a-9e1b-6d2a5f8c4e70</podcast:guid>
+    <item>
+      <title>积木早报 · 12月16日：全国电力负荷14.53亿千瓦今冬首破极值，武汉停课一天</title>
+      <description>今天三件事：①全国最大电力负荷12月15日达14.53亿千瓦，今冬首破历史度冬极值，武汉幼儿园、小学和初中停课一天；②中国11月工业、社零和固投全面低于预期，社零同比只增长0.5%；③俄乌完成最大规模换俘首波交换，双方各释放500人。
+本期时间轴：00:12 头条 / 00:42 科技 / 02:16 国内 / 04:27 国际 / 06:14 商业 / 08:07 财经
+关键词：财经早报、电力负荷、武汉暴雪、Apple智能、俄乌换俘
+觉得有用欢迎订阅《积木早报》，每天早上 6 点见；也欢迎在评论区留下你的判断。
+本期语音为 AI 合成，内容来源见节目内口播归因，财经不构成投资建议。</description>
+      <itunes:summary>今天三件事：①全国最大电力负荷12月15日达14.53亿千瓦，今冬首破历史度冬极值，武汉幼儿园、小学和初中停课一天；②中国11月工业、社零和固投全面低于预期，社零同比只增长0.5%；③俄乌完成最大规模换俘首波交换，双方各释放500人。
+本期时间轴：00:12 头条 / 00:42 科技 / 02:16 国内 / 04:27 国际 / 06:14 商业 / 08:07 财经
+关键词：财经早报、电力负荷、武汉暴雪、Apple智能、俄乌换俘
+觉得有用欢迎订阅《积木早报》，每天早上 6 点见；也欢迎在评论区留下你的判断。
+本期语音为 AI 合成，内容来源见节目内口播归因，财经不构成投资建议。</itunes:summary>
+      <link>https://www.xiaoyuzhoufm.com/podcast/6b18a963dd361f969fea6551</link>
+      <enclosure url="https://github.com/Tong1990/jimu-zaobao/releases/download/ep-2026-12-16/ep-2026-12-16.mp3" length="10224997" type="audio/mpeg"/>
+      <guid isPermaLink="false">jimu-zaobao-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 07:30:00 +0800</pubDate>
+      <itunes:duration>639</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>积木56</itunes:author>
+    </item>
     <item>
       <title>积木早报 · 12月9日：C919今年预计33架只交付12架，210架订单卡在哪</title>
       <description>今天三件事：C919今年预计33架只交付12架，210架订单卡在交付；霍尔木兹再升级，卡塔尔LNG船被击中，伊朗称满足七项要求两天内可重开海峡；美联储决议今夜落地，中国11月出口同比增30.2%。
